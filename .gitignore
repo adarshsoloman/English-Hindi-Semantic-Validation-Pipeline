@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Cache files
+cache/
+*.pkl
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (too large for GitHub)
+chunks/
+output/
+
+# Logs and reports
+logs/
+reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

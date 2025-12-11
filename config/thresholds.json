@@ -1,0 +1,4 @@
+{
+  "similarity_threshold": 0.75,
+  "batch_size": 32
+}
